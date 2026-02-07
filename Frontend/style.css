@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 20% -10%, #e0e7ff 0%, #f8fafc 60%, #ffffff 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: #111827;
+}
+
+/* Container */
+.container {
+  width: min(92vw, 520px);
+  background: #ffffff;
+  margin: 60px auto;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #0f172a;
+  font-size: 24px;
+  letter-spacing: 0.2px;
+}
+.subtitle {
+  text-align: center;
+  margin: -10px 0 18px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 2px;
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 12px;
+  margin-top: 6px;
+  border: 1px solid #cbd5f5;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #f8fafc;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+}
+
+/* Button */
+button {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(79, 70, 229, 0.28);
+  filter: brightness(1.02);
+}
+
+/* Links */
+.link {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Feedback Cards */
+.feedback-card {
+  background: #f8fafc;
+  padding: 16px;
+  margin-top: 12px;
+  border-left: 4px solid #4f46e5;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+.feedback-card h3 {
+  margin-bottom: 6px;
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.feedback-card p {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 40px auto;
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 21px;
+  }
+}
